@@ -1,0 +1,12 @@
+.Rproj.user
+.Rhistory
+.Rdata
+.Renviron
+.Ruserdata
+.httr-oauth
+.DS_Store
+.quarto
+renv/
+results/
+venv/
+.RData
